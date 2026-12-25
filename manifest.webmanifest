@@ -1,0 +1,17 @@
+{
+  "name": "Dla Nikoli",
+  "short_name": "Dla Nikoli",
+  "description": "Świąteczna kartka dla Nikoli od jej duo.",
+  "lang": "pl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffcad8",
+  "theme_color": "#ffcbd8",
+  "icons": [
+    {"src":"./kotek-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./kotek-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./kotek-maska.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
